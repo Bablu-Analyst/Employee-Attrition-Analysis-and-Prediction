@@ -19,10 +19,11 @@ An exploratory analysis and baseline machine-learning study of employee attritio
 | `Employee_Attrition_Data.py` | Python export of the EDA workflow; expects the CSV in the working directory. |
 | `Employee_Attrition_EDA_Report.html` | Rendered HTML export of the EDA notebook. |
 | `Employee_Attrition_Report.pdf` | Dashboard and summary report. |
+| `Employee_Attrition_Analysis.pbix` | Editable Power BI dashboard with the interactive report. |
 | `Predicting-Employee-Attrition.ipynb` | Data preprocessing, model training, and evaluation experiments. |
 | `LICENSE` | Apache License 2.0 for the project code. |
 
-The supplied files do not include an editable Power BI `.pbix` file. The dataset may have separate terms from the project code; review its source terms before redistribution.
+The Power BI `.pbix` file contains the interactive editable report. The dataset may have separate terms from the project code; review its source terms before redistribution.
 
 ## Findings from the supplied data
 
